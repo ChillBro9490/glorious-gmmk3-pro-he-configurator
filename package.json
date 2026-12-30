@@ -1,0 +1,15 @@
+{
+  "description": "WebHID configurator prototype for the Glorious GMMK 3 Pro HE 65% Wired ANSI",
+  "engines": {
+    "node": ">=20"
+  },
+  "name": "becsi-glorious-configurator",
+  "private": true,
+  "scripts": {
+    "check": "node --check src/app.js && node --check src/device.js && node --check src/protocol.js && node --test",
+    "start": "python3 -m http.server 8765",
+    "test": "node --test"
+  },
+  "type": "module",
+  "version": "0.2.0"
+}
