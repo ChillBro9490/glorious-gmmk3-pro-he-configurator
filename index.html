@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>Becsi Glorious Configurator – prototípus</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%237c3aed%22/><text x=%2250%22 y=%2268%22 font-size=%2258%22 text-anchor=%22middle%22 fill=%22white%22>G</text></svg>" />
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <div id="update-banner" class="update-banner" hidden>
+        <span>Új verzió érhető el.</span>
+        <button id="update-now" class="primary" type="button">Frissítés most</button>
+      </div>
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Saját Glorious konfigurátor · 0.2 polling teszt</p>
+          <h1>GMMK 3 Pro HE 65%</h1>
+          <p class="lead">
+            Ez a változat felismeri a billentyűzetet, és egyetlen engedélyezett
+            írástesztet tud futtatni: <strong>8000 Hz polling az 1. profilra.</strong>
+          </p>
+        </div>
+        <div class="safety" role="status" aria-label="Biztonsági állapot">
+          <span class="safety-dot" aria-hidden="true"></span>
+          <div>
+            <strong>Egyetlen írásteszt</strong>
+            <span>Csak 8000 Hz polling, semmi más</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="card actions" aria-labelledby="connect-title">
+        <div>
+          <h2 id="connect-title">1. Csatlakozás</h2>
+          <p>
+            Zárd be a Glorious Core-t, majd válaszd ki a billentyűzetet. A böngésző
+            csak a kattintásod után kérhet hozzáférést az USB-eszközhöz.
+          </p>
+        </div>
+        <div class="button-row">
+          <button id="connect-exact" class="primary" type="button">
+            Billentyűzet kiválasztása
+          </button>
+          <button id="connect-broad" type="button">
+            Nem jelenik meg? Minden Glorious eszköz
+          </button>
+          <button id="disconnect" type="button" disabled>Lekapcsolás</button>
+        </div>
+        <p id="status" class="status" role="status" aria-live="polite">
+          Még nincs csatlakoztatott eszköz.
+        </p>
+      </section>
+
+      <section class="grid">
+        <article class="card" aria-labelledby="device-title">
+          <h2 id="device-title">2. Eszköz</h2>
+          <dl id="device-details" class="details">
+            <div><dt>Állapot</dt><dd>Nincs eszköz</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" aria-labelledby="checks-title">
+          <h2 id="checks-title">3. Ellenőrzések</h2>
+          <ul id="checks" class="checks">
+            <li class="pending">Csatlakozás után jelennek meg.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="card" aria-labelledby="polling-title">
+        <div class="section-head">
+          <div>
+            <h2 id="polling-title">4. Polling írásteszt</h2>
+            <p>
+              Csak akkor engedélyezett, ha minden ellenőrzés sikerült. A teszt az
+              1. profil pollingját állítja 8000 Hz-re. Actuationhöz, Rapid
+              Triggerhöz és billentyűkiosztáshoz nem nyúl.
+            </p>
+          </div>
+          <div class="button-row compact">
+            <button id="polling-test" class="primary" type="button" disabled>
+              8000 Hz teszt küldése
+            </button>
+          </div>
+        </div>
+        <p id="polling-status" class="status" role="status" aria-live="polite">
+          Előbb csatlakoztasd a billentyűzetet.
+        </p>
+      </section>
+
+      <section class="card" aria-labelledby="diagnostic-title">
+        <div class="section-head">
+          <div>
+            <h2 id="diagnostic-title">5. Diagnosztika</h2>
+            <p>
+              A jelentés csak USB-azonosítót és HID-leírókat tartalmaz. Sorozatszámot,
+              személyes adatot és billentyűleütést nem gyűjt.
+            </p>
+          </div>
+          <div class="button-row compact">
+            <button id="copy-report" type="button" disabled>Jelentés másolása</button>
+            <button id="download-report" type="button" disabled>JSON letöltése</button>
+          </div>
+        </div>
+        <pre id="report" tabindex="0">Még nincs jelentés.</pre>
+      </section>
+
+      <section class="card" aria-labelledby="events-title">
+        <h2 id="events-title">Bejövő HID-események</h2>
+        <p>
+          Ha profil- vagy rétegváltáskor érkezik esemény, itt csak a report
+          azonosítója és hossza jelenik meg, a nyers tartalma nem. A program nem
+          válaszol rá automatikusan.
+        </p>
+        <ol id="events" class="events">
+          <li>Még nincs esemény.</li>
+        </ol>
+      </section>
+
+      <footer>
+        <p>
+          Nem hivatalos projekt. A Glorious és a GMMK a tulajdonosaik védjegyei.
+          További írási funkció csak külön teszt és engedély után kerülhet bele.
+        </p>
+      </footer>
+    </main>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
