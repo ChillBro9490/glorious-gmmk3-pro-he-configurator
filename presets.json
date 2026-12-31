@@ -1,0 +1,491 @@
+{
+  "presets": [
+    {
+      "id": "becsi-valorant",
+      "name": "Becsi Valorant",
+      "author": "Becsi",
+      "description": "WASD 0,5 mm Rapid Triggerrel, képességek 1,0 mm, piros világítás.",
+      "genre": "fps",
+      "tags": [
+        "valorant",
+        "fps"
+      ],
+      "lighting": {
+        "effect": "single",
+        "color": "#ff4655",
+        "brightness": 100,
+        "speed": 50,
+        "customColors": {
+          "KeyW": "#ffffff",
+          "KeyA": "#ffffff",
+          "KeyS": "#ffffff",
+          "KeyD": "#ffffff",
+          "Space": "#ff4655"
+        }
+      },
+      "actuation": {
+        "global": {
+          "press": 1,
+          "rapid": true,
+          "rapidPress": 0.1,
+          "rapidRelease": 0.1,
+          "deadzone": 3.7
+        },
+        "keys": {
+          "KeyW": {
+            "press": 0.5,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "KeyA": {
+            "press": 0.5,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "KeyS": {
+            "press": 0.5,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "KeyD": {
+            "press": 0.5,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "Space": {
+            "press": 0.5,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "ShiftLeft": {
+            "press": 1,
+            "rapid": false,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "ControlLeft": {
+            "press": 1,
+            "rapid": false,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          }
+        }
+      }
+    },
+    {
+      "id": "sziv-melylila",
+      "name": "Szív mélylilán",
+      "author": "Szolgám",
+      "description": "Piros szív forma mélylila háttéren, nyugodt actuationnal.",
+      "genre": "világítás",
+      "tags": [
+        "szív",
+        "lila"
+      ],
+      "lighting": {
+        "effect": "single",
+        "color": "#3b0764",
+        "brightness": 100,
+        "speed": 35,
+        "customColors": {
+          "Digit4": "#ff1744",
+          "Digit5": "#ff1744",
+          "Digit8": "#ff1744",
+          "Digit9": "#ff1744",
+          "KeyE": "#ff1744",
+          "KeyR": "#ff4060",
+          "KeyT": "#ff5c8a",
+          "KeyY": "#ff5c8a",
+          "KeyU": "#ff4060",
+          "KeyI": "#ff1744",
+          "KeyD": "#ff1744",
+          "KeyF": "#ff2d55",
+          "KeyG": "#ff5c8a",
+          "KeyH": "#ff5c8a",
+          "KeyJ": "#ff2d55",
+          "KeyK": "#ff1744",
+          "KeyC": "#e60037",
+          "KeyV": "#ff1744",
+          "KeyB": "#ff2d55",
+          "KeyN": "#ff1744",
+          "KeyM": "#e60037",
+          "Space": "#ff1744"
+        }
+      },
+      "actuation": {
+        "global": {
+          "press": 1.2,
+          "rapid": true,
+          "rapidPress": 0.2,
+          "rapidRelease": 0.2,
+          "deadzone": 3.7
+        },
+        "keys": {}
+      }
+    },
+    {
+      "id": "ejszakai-gepeles",
+      "name": "Éjszakai gépelés",
+      "author": "Szolgám",
+      "description": "Halk fény, stabil 2,0 mm actuation, Rapid Trigger nélkül.",
+      "genre": "gépelés",
+      "tags": [
+        "gépelés",
+        "éjjel"
+      ],
+      "lighting": {
+        "effect": "breathing",
+        "color": "#1e3a8a",
+        "brightness": 35,
+        "speed": 25,
+        "customColors": {}
+      },
+      "actuation": {
+        "global": {
+          "press": 2,
+          "rapid": false,
+          "rapidPress": 0.1,
+          "rapidRelease": 0.1,
+          "deadzone": 3.7
+        },
+        "keys": {}
+      }
+    },
+    {
+      "id": "moba-kezdo",
+      "name": "MOBA kezdő",
+      "author": "Közösség",
+      "description": "Q/W/E/R érzékeny, tárgyak számgombokon, zöld fény.",
+      "genre": "moba",
+      "tags": [
+        "moba",
+        "lol",
+        "dota"
+      ],
+      "lighting": {
+        "effect": "breathing",
+        "color": "#22c55e",
+        "brightness": 90,
+        "speed": 40,
+        "customColors": {
+          "KeyQ": "#ffffff",
+          "KeyW": "#ffffff",
+          "KeyE": "#ffffff",
+          "KeyR": "#facc15"
+        }
+      },
+      "actuation": {
+        "global": {
+          "press": 1.2,
+          "rapid": true,
+          "rapidPress": 0.2,
+          "rapidRelease": 0.2,
+          "deadzone": 3.7
+        },
+        "keys": {
+          "KeyQ": {
+            "press": 0.6,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "KeyW": {
+            "press": 0.6,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "KeyE": {
+            "press": 0.6,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "KeyR": {
+            "press": 0.6,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "Digit1": {
+            "press": 1,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "Digit2": {
+            "press": 1,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "Digit3": {
+            "press": 1,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "Digit4": {
+            "press": 1,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "Digit5": {
+            "press": 1,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "Digit6": {
+            "press": 1,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "ArrowUp": {
+            "press": 1.5,
+            "rapid": false,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "ArrowDown": {
+            "press": 1.5,
+            "rapid": false,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "ArrowLeft": {
+            "press": 1.5,
+            "rapid": false,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "ArrowRight": {
+            "press": 1.5,
+            "rapid": false,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "Space": {
+            "press": 0.8,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          }
+        }
+      }
+    },
+    {
+      "id": "verseny-finoman",
+      "name": "Verseny finoman",
+      "author": "Közösség",
+      "description": "WASD finom 1,5 mm, kézifék gyors, narancs hullám.",
+      "genre": "verseny",
+      "tags": [
+        "verseny",
+        "autó"
+      ],
+      "lighting": {
+        "effect": "wave",
+        "color": "#f97316",
+        "brightness": 100,
+        "speed": 60,
+        "customColors": {}
+      },
+      "actuation": {
+        "global": {
+          "press": 1.5,
+          "rapid": false,
+          "rapidPress": 0.1,
+          "rapidRelease": 0.1,
+          "deadzone": 3.7
+        },
+        "keys": {
+          "KeyW": {
+            "press": 1.5,
+            "rapid": true,
+            "rapidPress": 0.3,
+            "rapidRelease": 0.3,
+            "deadzone": 3.7
+          },
+          "KeyA": {
+            "press": 1.5,
+            "rapid": true,
+            "rapidPress": 0.3,
+            "rapidRelease": 0.3,
+            "deadzone": 3.7
+          },
+          "KeyS": {
+            "press": 1.5,
+            "rapid": true,
+            "rapidPress": 0.3,
+            "rapidRelease": 0.3,
+            "deadzone": 3.7
+          },
+          "KeyD": {
+            "press": 1.5,
+            "rapid": true,
+            "rapidPress": 0.3,
+            "rapidRelease": 0.3,
+            "deadzone": 3.7
+          },
+          "Space": {
+            "press": 0.8,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "ShiftLeft": {
+            "press": 1,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          }
+        }
+      }
+    },
+    {
+      "id": "platformer-pontos",
+      "name": "Platformer pontos",
+      "author": "Közösség",
+      "description": "Nyilak és ugrás 0,5 mm Rapid Triggerrel, szivárvány fény.",
+      "genre": "platformer",
+      "tags": [
+        "platformer",
+        "ugrás"
+      ],
+      "lighting": {
+        "effect": "rainbow",
+        "color": "#eab308",
+        "brightness": 100,
+        "speed": 50,
+        "customColors": {}
+      },
+      "actuation": {
+        "global": {
+          "press": 1,
+          "rapid": true,
+          "rapidPress": 0.1,
+          "rapidRelease": 0.1,
+          "deadzone": 3.7
+        },
+        "keys": {
+          "ArrowUp": {
+            "press": 0.5,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "ArrowDown": {
+            "press": 0.5,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "ArrowLeft": {
+            "press": 0.5,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "ArrowRight": {
+            "press": 0.5,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "Space": {
+            "press": 0.5,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "KeyZ": {
+            "press": 0.5,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "KeyX": {
+            "press": 0.5,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "KeyC": {
+            "press": 0.5,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "KeyW": {
+            "press": 0.8,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "KeyA": {
+            "press": 0.8,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "KeyS": {
+            "press": 0.8,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          },
+          "KeyD": {
+            "press": 0.8,
+            "rapid": true,
+            "rapidPress": 0.1,
+            "rapidRelease": 0.1,
+            "deadzone": 3.7
+          }
+        }
+      }
+    }
+  ]
+}
